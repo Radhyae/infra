@@ -1,0 +1,7 @@
+version: 3
+projects:
+- name: aws-poc
+  dir: .
+  autoplan:
+    enabled: true
+    when_modified: ["*.tf"]
